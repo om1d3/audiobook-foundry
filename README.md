@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/logo-512.png" width="140" alt="audiobook-foundry"></p>
+
 # audiobook-foundry
 
 **Drop a PDF, EPUB, or URL into a folder — get a chaptered M4B audiobook in your library, narrated by free Microsoft Edge neural voices. Unattended, self-hosted, $0.**
