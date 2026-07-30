@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/logo-512.png" width="140" alt="audiobook-foundry"></p>
+<p align="center"><img src="assets/audiobook-foundry_logo.png" width="140" alt="audiobook-foundry"></p>
 
 # audiobook-foundry
 
