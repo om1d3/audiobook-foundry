@@ -1,0 +1,17 @@
+# audiobook-foundry — example deployment
+# Copy to docker-compose.yml, adjust volumes and .env, then:
+#   docker compose up -d --build
+services:
+  audiobook-foundry:
+    build: .
+    container_name: audiobook-foundry   # at home, ours is named lrrr
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "5051:5051"
+    volumes:
+      - ./input:/input
+      - ./audiobooks:/audiobooks        # point at your library root
+    # Resource caps that proved sane in production on a 4-core host:
+    mem_limit: 4G
+    cpus: 0.6
