@@ -1,4 +1,4 @@
-# audiobook-foundry — example deployment
+# audiobook-foundry – example deployment
 # Copy to docker-compose.yml, adjust volumes and .env, then:
 #   docker compose up -d --build
 services:

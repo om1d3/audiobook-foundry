@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""audiobook-foundry web interface — upload files or paste URLs for audiobook conversion.
+"""audiobook-foundry web interface – upload files or paste URLs for audiobook conversion.
 
 Version 0.1.0 (public lineage of the "lrrr" pipeline, v109). MIT licensed.
 Vibe-coded; see the README disclaimer before trusting it with anything precious.
@@ -152,7 +152,7 @@ def index():
             queue_rows += f'<tr><td>{item["icon"]} {item["voice"]}</td><td class="mono">{item["file"]}</td><td>{st}</td></tr>\n'
 
     if not queue_rows:
-        queue_rows = '<tr><td colspan="3" class="empty">No files in queue — upload something above</td></tr>'
+        queue_rows = '<tr><td colspan="3" class="empty">No files in queue – upload something above</td></tr>'
 
     completed_rows = ""
     if completed:
@@ -303,7 +303,7 @@ footer {{ margin-top: 48px; text-align: center; color: var(--muted); font-size: 
             </svg>
             <span>audiobook-foundry</span>
         </h1>
-        <p>Drop a PDF, EPUB, or URL — get an audiobook in your library</p>
+        <p>Drop a PDF, EPUB, or URL – get an audiobook in your library</p>
         <p class="hint">Filename format: Author - Title.pdf</p>
     </header>
 
@@ -339,14 +339,14 @@ footer {{ margin-top: 48px; text-align: center; color: var(--muted); font-size: 
                 if (data.state === "idle" || data.state === "") {{
                     if (row) row.style.display = "none";
                     if (lastState !== "" && lastState !== "idle") {{
-                        // Conversion just finished — reload to update completed table
+                        // Conversion just finished – reload to update completed table
                         window.location.reload();
                     }}
                 }} else {{
                     if (row) {{
                         row.style.display = "";
                     }} else {{
-                        // No active row in DOM — reload to show it
+                        // No active row in DOM – reload to show it
                         if (lastState === "idle" || lastState === "") {{
                             window.location.reload();
                         }}

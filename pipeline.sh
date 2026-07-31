@@ -1,8 +1,8 @@
 #!/bin/bash
 # ============================================================
-# audiobook-foundry — unattended text-to-audiobook pipeline
+# audiobook-foundry – unattended text-to-audiobook pipeline
 # Version: 0.1.0 (public lineage of the "lrrr" pipeline, v109)
-# License: MIT — see LICENSE. Vibe-coded; see README disclaimer.
+# License: MIT – see LICENSE. Vibe-coded; see README disclaimer.
 # ============================================================
 set -uo pipefail
 
@@ -89,7 +89,7 @@ preprocess_text() {
 }
 
 # ------------------------------------------------------------
-# Metadata sanitizer — caps oversized text tags in the final M4B.
+# Metadata sanitizer – caps oversized text tags in the final M4B.
 # Rationale: at least one downstream client (ShelfDroid on Android) crashes
 # with SQLiteBlobTooBigException when a single library item's metadata row
 # exceeds Android's 2 MB CursorWindow. Fixing it at the generation boundary
@@ -464,7 +464,7 @@ for dir in "${!VOICE_MAP[@]}"; do
 done
 
 if [ "${#VOICE_MAP[@]}" -eq 0 ]; then
-    err "AF_VOICES parsed to an empty voice map — nothing to watch. Exiting."
+    err "AF_VOICES parsed to an empty voice map – nothing to watch. Exiting."
     exit 1
 fi
 

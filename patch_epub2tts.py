@@ -56,7 +56,7 @@ new_function = '''def run_edgespeak(sentence, speaker, filename):
             print(f"Attempt {speakattempt+1}/3 failed with \\'{sentence}\\' in run_edgespeak with error: {e}")
             time.sleep(3)
     else:
-        # PATCH: all retries failed — create silence instead of exit()
+        # PATCH: all retries failed – create silence instead of exit()
         print(f"  SKIPPED sentence \\'{sentence}\\' after 3 attempts. Inserting silence.")
         from pydub import AudioSegment as _AS
         _AS.silent(duration=500).export(filename, format="mp3")
